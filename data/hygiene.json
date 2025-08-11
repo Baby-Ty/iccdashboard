@@ -1,0 +1,19 @@
+[
+  { "clientId": 101, "staleDevices": 5, "patchOkPct": 76, "storageAlerts": 1 },
+  { "clientId": 102, "staleDevices": 2, "patchOkPct": 91, "storageAlerts": 0 },
+  { "clientId": 103, "staleDevices": 8, "patchOkPct": 64, "storageAlerts": 3 },
+
+  { "clientId": 201, "staleDevices": 1, "patchOkPct": 93, "storageAlerts": 0 },
+  { "clientId": 202, "staleDevices": 6, "patchOkPct": 70, "storageAlerts": 2 },
+  { "clientId": 203, "staleDevices": 3, "patchOkPct": 85, "storageAlerts": 1 },
+
+  { "clientId": 301, "staleDevices": 0, "patchOkPct": 98, "storageAlerts": 0 },
+  { "clientId": 302, "staleDevices": 7, "patchOkPct": 60, "storageAlerts": 4 },
+  { "clientId": 303, "staleDevices": 2, "patchOkPct": 90, "storageAlerts": 0 },
+
+  { "clientId": 401, "staleDevices": 1, "patchOkPct": 95, "storageAlerts": 0 },
+  { "clientId": 402, "staleDevices": 5, "patchOkPct": 72, "storageAlerts": 2 },
+  { "clientId": 403, "staleDevices": 2, "patchOkPct": 88, "storageAlerts": 0 }
+]
+
+

@@ -1,0 +1,33 @@
+[
+  { "id": "T001", "clientId": 101, "title": "Network connectivity issues", "status": "open", "owner": "Tech-1", "lastTouch": "2025-01-15T14:30:00Z", "promisedBy": "2025-01-17T17:00:00Z", "slaRisk": true },
+  { "id": "T002", "clientId": 101, "title": "Email server maintenance", "status": "in_progress", "owner": "Tech-2", "lastTouch": "2025-01-16T10:00:00Z", "promisedBy": "2025-01-18T12:00:00Z", "slaRisk": false },
+  { "id": "T003", "clientId": 101, "title": "VPN access problems", "status": "open", "owner": "Tech-1", "lastTouch": "2025-01-14T16:45:00Z", "promisedBy": "2025-01-16T17:00:00Z", "slaRisk": true },
+
+  { "id": "T004", "clientId": 102, "title": "Software update request", "status": "waiting_client", "owner": "Tech-3", "lastTouch": "2025-01-16T09:15:00Z", "promisedBy": "2025-01-18T15:00:00Z", "slaRisk": false },
+  { "id": "T005", "clientId": 102, "title": "User account setup", "status": "resolved", "owner": "Tech-2", "lastTouch": "2025-01-15T11:30:00Z", "promisedBy": null, "slaRisk": false },
+
+  { "id": "T006", "clientId": 103, "title": "Database performance issues", "status": "escalated", "owner": "Tech-4", "lastTouch": "2025-01-14T16:45:00Z", "promisedBy": "2025-01-17T09:00:00Z", "slaRisk": true },
+  { "id": "T007", "clientId": 103, "title": "Backup system failure", "status": "open", "owner": "Tech-1", "lastTouch": "2025-01-13T14:20:00Z", "promisedBy": "2025-01-16T16:00:00Z", "slaRisk": true },
+
+  { "id": "T008", "clientId": 201, "title": "Security audit compliance", "status": "in_progress", "owner": "Tech-5", "lastTouch": "2025-01-16T11:20:00Z", "promisedBy": "2025-01-20T17:00:00Z", "slaRisk": false },
+
+  { "id": "T009", "clientId": 202, "title": "Application deployment", "status": "open", "owner": "Tech-3", "lastTouch": "2025-01-15T13:30:00Z", "promisedBy": "2025-01-18T10:00:00Z", "slaRisk": false },
+  { "id": "T010", "clientId": 202, "title": "Load balancer configuration", "status": "waiting_vendor", "owner": "Tech-4", "lastTouch": "2025-01-14T09:45:00Z", "promisedBy": "2025-01-17T14:00:00Z", "slaRisk": true },
+
+  { "id": "T011", "clientId": 301, "title": "Firewall rule update", "status": "open", "owner": "Tech-2", "lastTouch": "2025-01-16T08:45:00Z", "promisedBy": "2025-01-17T12:00:00Z", "slaRisk": false },
+  { "id": "T012", "clientId": 301, "title": "SSL certificate renewal", "status": "in_progress", "owner": "Tech-1", "lastTouch": "2025-01-15T16:30:00Z", "promisedBy": "2025-01-18T09:00:00Z", "slaRisk": false },
+
+  { "id": "T013", "clientId": 302, "title": "Critical system outage", "status": "escalated", "owner": "Tech-5", "lastTouch": "2025-01-13T12:00:00Z", "promisedBy": "2025-01-16T08:00:00Z", "slaRisk": true },
+  { "id": "T014", "clientId": 302, "title": "Data migration issues", "status": "open", "owner": "Tech-4", "lastTouch": "2025-01-14T10:15:00Z", "promisedBy": "2025-01-17T15:00:00Z", "slaRisk": true },
+  { "id": "T015", "clientId": 302, "title": "Performance optimization", "status": "open", "owner": "Tech-3", "lastTouch": "2025-01-12T14:30:00Z", "promisedBy": "2025-01-16T11:00:00Z", "slaRisk": true },
+
+  { "id": "T016", "clientId": 303, "title": "API integration support", "status": "resolved", "owner": "Tech-2", "lastTouch": "2025-01-16T15:30:00Z", "promisedBy": null, "slaRisk": false },
+
+  { "id": "T017", "clientId": 401, "title": "Printer connectivity", "status": "open", "owner": "Tech-1", "lastTouch": "2025-01-15T17:20:00Z", "promisedBy": "2025-01-17T10:00:00Z", "slaRisk": false },
+  { "id": "T018", "clientId": 401, "title": "Software licensing", "status": "waiting_client", "owner": "Tech-3", "lastTouch": "2025-01-14T13:45:00Z", "promisedBy": "2025-01-18T16:00:00Z", "slaRisk": false },
+
+  { "id": "T019", "clientId": 402, "title": "Email migration", "status": "in_progress", "owner": "Tech-4", "lastTouch": "2025-01-14T10:30:00Z", "promisedBy": "2025-01-17T13:00:00Z", "slaRisk": false },
+  { "id": "T020", "clientId": 402, "title": "Backup restore request", "status": "escalated", "owner": "Tech-5", "lastTouch": "2025-01-13T15:20:00Z", "promisedBy": "2025-01-16T12:00:00Z", "slaRisk": true },
+
+  { "id": "T021", "clientId": 403, "title": "Website hosting setup", "status": "resolved", "owner": "Tech-2", "lastTouch": "2025-01-16T14:15:00Z", "promisedBy": null, "slaRisk": false }
+]

@@ -1,0 +1,17 @@
+[
+  { "id": 101, "name": "Acme Corp", "deskId": 1, "openTickets": 5, "noUpdate24h": 2, "slaAtRisk": 1, "lastRating": "sad", "lastTouch": "2025-01-15T14:30:00Z", "owner": "AM-1", "planStart": "2025-07-01", "planEnd": "2025-09-30" },
+  { "id": 102, "name": "Globex", "deskId": 1, "openTickets": 2, "noUpdate24h": 0, "slaAtRisk": 0, "lastRating": "happy", "lastTouch": "2025-01-16T09:15:00Z", "owner": "AM-2", "planStart": "2025-06-15", "planEnd": "2025-10-15" },
+  { "id": 103, "name": "Initech", "deskId": 1, "openTickets": 8, "noUpdate24h": 3, "slaAtRisk": 2, "lastRating": "sad", "lastTouch": "2025-01-14T16:45:00Z", "owner": "AM-3", "planStart": "2025-07-10", "planEnd": "2025-10-10" },
+
+  { "id": 201, "name": "Umbrella Co", "deskId": 2, "openTickets": 1, "noUpdate24h": 0, "slaAtRisk": 0, "lastRating": "excited", "lastTouch": "2025-01-16T11:20:00Z", "owner": "AM-4", "planStart": "2025-05-01", "planEnd": "2025-08-01" },
+  { "id": 202, "name": "Soylent", "deskId": 2, "openTickets": 4, "noUpdate24h": 1, "slaAtRisk": 1, "lastRating": "happy", "lastTouch": "2025-01-15T13:30:00Z", "owner": "AM-5", "planStart": "2025-06-01", "planEnd": "2025-09-01" },
+  { "id": 203, "name": "Stark Industries", "deskId": 2, "openTickets": 0, "noUpdate24h": 0, "slaAtRisk": 0, "lastRating": "excited", "lastTouch": "2025-01-16T10:00:00Z", "owner": "AM-4", "planStart": "2025-06-20", "planEnd": "2025-10-20" },
+
+  { "id": 301, "name": "Wayne Enterprises", "deskId": 3, "openTickets": 3, "noUpdate24h": 1, "slaAtRisk": 0, "lastRating": "happy", "lastTouch": "2025-01-16T08:45:00Z", "owner": "AM-6", "planStart": "2025-07-05", "planEnd": "2025-11-05" },
+  { "id": 302, "name": "Hooli", "deskId": 3, "openTickets": 12, "noUpdate24h": 5, "slaAtRisk": 4, "lastRating": "sad", "lastTouch": "2025-01-13T12:00:00Z", "owner": "AM-7", "planStart": "2025-07-15", "planEnd": "2025-10-15" },
+  { "id": 303, "name": "Pied Piper", "deskId": 3, "openTickets": 2, "noUpdate24h": 0, "slaAtRisk": 0, "lastRating": "happy", "lastTouch": "2025-01-16T15:30:00Z", "owner": "AM-6", "planStart": "2025-05-10", "planEnd": "2025-08-10" },
+
+  { "id": 401, "name": "Vandelay Industries", "deskId": 4, "openTickets": 3, "noUpdate24h": 1, "slaAtRisk": 0, "lastRating": "happy", "lastTouch": "2025-01-15T17:20:00Z", "owner": "AM-8", "planStart": "2025-06-01", "planEnd": "2025-09-01" },
+  { "id": 402, "name": "Dunder Mifflin", "deskId": 4, "openTickets": 6, "noUpdate24h": 2, "slaAtRisk": 1, "lastRating": "sad", "lastTouch": "2025-01-14T10:30:00Z", "owner": "AM-9", "planStart": "2025-07-01", "planEnd": "2025-10-01" },
+  { "id": 403, "name": "Paper Street", "deskId": 4, "openTickets": 1, "noUpdate24h": 0, "slaAtRisk": 0, "lastRating": "happy", "lastTouch": "2025-01-16T14:15:00Z", "owner": "AM-8", "planStart": "2025-06-10", "planEnd": "2025-09-10" }
+]

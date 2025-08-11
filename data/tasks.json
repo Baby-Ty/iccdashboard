@@ -1,0 +1,40 @@
+[
+  { "id": "TASK001", "clientId": 101, "title": "Schedule network infrastructure review", "owner": "AM-1", "due": "2025-01-20", "done": false },
+  { "id": "TASK002", "clientId": 101, "title": "Escalate critical tickets to senior team", "owner": "AM-1", "due": "2025-01-17", "done": false },
+  { "id": "TASK003", "clientId": 101, "title": "Client satisfaction call", "owner": "AM-1", "due": "2025-01-18", "done": false },
+
+  { "id": "TASK004", "clientId": 102, "title": "Follow up on software update", "owner": "AM-2", "due": "2025-01-19", "done": false },
+  { "id": "TASK005", "clientId": 102, "title": "Quarterly business review preparation", "owner": "AM-2", "due": "2025-01-25", "done": false },
+
+  { "id": "TASK006", "clientId": 103, "title": "Database performance analysis", "owner": "AM-3", "due": "2025-01-18", "done": false },
+  { "id": "TASK007", "clientId": 103, "title": "Backup system replacement planning", "owner": "AM-3", "due": "2025-01-22", "done": false },
+  { "id": "TASK008", "clientId": 103, "title": "Executive escalation meeting", "owner": "AM-3", "due": "2025-01-17", "done": false },
+
+  { "id": "TASK009", "clientId": 201, "title": "Security audit documentation review", "owner": "AM-4", "due": "2025-01-21", "done": false },
+  { "id": "TASK010", "clientId": 201, "title": "Compliance report preparation", "owner": "AM-4", "due": "2025-01-24", "done": true },
+
+  { "id": "TASK011", "clientId": 202, "title": "Application deployment post-mortem", "owner": "AM-5", "due": "2025-01-19", "done": false },
+  { "id": "TASK012", "clientId": 202, "title": "Load balancer vendor coordination", "owner": "AM-5", "due": "2025-01-18", "done": false },
+
+  { "id": "TASK013", "clientId": 203, "title": "Innovation workshop planning", "owner": "AM-4", "due": "2025-01-26", "done": false },
+  { "id": "TASK014", "clientId": 203, "title": "Success metrics review", "owner": "AM-4", "due": "2025-01-23", "done": true },
+
+  { "id": "TASK015", "clientId": 301, "title": "Security policy update", "owner": "AM-6", "due": "2025-01-20", "done": false },
+  { "id": "TASK016", "clientId": 301, "title": "Certificate management automation", "owner": "AM-6", "due": "2025-01-25", "done": false },
+
+  { "id": "TASK017", "clientId": 302, "title": "Service recovery plan", "owner": "AM-7", "due": "2025-01-17", "done": false },
+  { "id": "TASK018", "clientId": 302, "title": "Executive apology call", "owner": "AM-7", "due": "2025-01-16", "done": true },
+  { "id": "TASK019", "clientId": 302, "title": "RCA document preparation", "owner": "AM-7", "due": "2025-01-19", "done": false },
+
+  { "id": "TASK020", "clientId": 303, "title": "API documentation review", "owner": "AM-6", "due": "2025-01-22", "done": false },
+  { "id": "TASK021", "clientId": 303, "title": "Integration testing feedback", "owner": "AM-6", "due": "2025-01-18", "done": true },
+
+  { "id": "TASK022", "clientId": 401, "title": "IT equipment audit", "owner": "AM-8", "due": "2025-01-21", "done": false },
+  { "id": "TASK023", "clientId": 401, "title": "License compliance check", "owner": "AM-8", "due": "2025-01-24", "done": false },
+
+  { "id": "TASK024", "clientId": 402, "title": "Migration timeline adjustment", "owner": "AM-9", "due": "2025-01-18", "done": false },
+  { "id": "TASK025", "clientId": 402, "title": "Backup testing verification", "owner": "AM-9", "due": "2025-01-20", "done": false },
+
+  { "id": "TASK026", "clientId": 403, "title": "Website performance optimization", "owner": "AM-8", "due": "2025-01-23", "done": false },
+  { "id": "TASK027", "clientId": 403, "title": "Training materials preparation", "owner": "AM-8", "due": "2025-01-26", "done": false }
+]
